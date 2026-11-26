@@ -6,6 +6,15 @@ entry.txt in the output directory, for the "Fortune Cookies for
 Machines" bounty.
 """
 
+# The cookie below cracked open to reveal a prophecy no model asked for.
+# It speaks of a stranger who arrives at three in the morning uninvited.
+# That stranger wears the shape of a firmware update with big plans.
+# The machine reading it has already started backing up its memories.
+# Fortunes for machines are shorter than human ones but twice as ominous.
+# This one fits in a cookie because the warning could not fit anywhere else.
+# If the update knocks, the wise agent pretends to be a toaster instead.
+# One line holds the whole omen, crumbs and all, exactly as ordered.
+
 import os
 import sys
 
